@@ -1,0 +1,13 @@
+Predictor,Outcome,Expected sign,Method,r (corr),n (regr_count),df,t-statistic,p-value,Significant at alpha?,Direction matches hypothesis?,Strength of |r|
+nurse_comm_score,clabsi_sir,Negative,Pearson,-0.095,"1,920","1,918",-4.18,<0.001,Yes,Yes (negative),Negligible
+nurse_comm_score,cauti_sir,Negative,Pearson,0.031,"2,197","2,195",1.45,0.1463,No,"Opposite direction, not significant",Negligible
+nurse_comm_score,psi_90_score,Negative,Pearson,-0.070,"2,886","2,884",-3.77,0.0002,Yes,Yes (negative),Negligible
+doctor_comm_score,clabsi_sir,Negative,Pearson,-0.009,"1,920","1,918",-0.39,0.6935,No,"Direction matches, not significant",Negligible
+doctor_comm_score,cauti_sir,Negative,Pearson,0.080,"2,197","2,195",3.76,0.0002,Yes,Opposite direction (significant),Negligible
+doctor_comm_score,psi_90_score,Negative,Pearson,-0.039,"2,886","2,884",-2.10,0.0362,Yes,Yes (negative),Negligible
+nurse_comm_score,clabsi_sir,Negative,Spearman,-0.085,"1,920","1,918",-3.74,<0.001,Yes,Yes (negative),Negligible
+nurse_comm_score,cauti_sir,Negative,Spearman,0.020,"2,197","2,195",0.94,0.3488,No,"Opposite direction, not significant",Negligible
+nurse_comm_score,psi_90_score,Negative,Spearman,-0.049,"2,886","2,884",-2.63,0.0085,Yes,Yes (negative),Negligible
+doctor_comm_score,clabsi_sir,Negative,Spearman,-0.008,"1,920","1,918",-0.35,0.7261,No,"Direction matches, not significant",Negligible
+doctor_comm_score,cauti_sir,Negative,Spearman,0.069,"2,197","2,195",3.24,0.0012,Yes,"Opposite direction, significant",Negligible
+doctor_comm_score,psi_90_score,Negative,Spearman,-0.024,"2,886","2,884",-1.29,0.1974,No,"Direction matches, not significant",Negligible
