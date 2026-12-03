@@ -219,14 +219,16 @@ from ranked;
 */
 
 /*
-Spearman results were consistent in the direction of the Pearson for all six pairs. Slightly smaller magnitude
+Spearman results were consistent in the direction with the Pearson for all six pairs. Slightly smaller magnitudes
 suggest the findings are not driven by extreme values or tied zeros.
 
-Pair				Pearson r	Spearman ρ	n
-nurse vs CLABSI		−0.095		−0.085		1,920
-doctor vs CLABSI	−0.009		−0.008		1,920
-nurse vs CAUTI		+0.031		+0.020		2,197
-doctor vs CAUTI		+0.080		+0.069		2,197
-nurse vs PSI-90		−0.070		−0.049		2,886
-doctor vs PSI-90	−0.039		−0.024		2,886
+Pair                Pearson r   p        Spearman ρ   p        n
+nurse vs CLABSI     −0.095      <0.001   −0.085       <0.001   1,920
+doctor vs CLABSI    −0.009      0.6935   −0.008       0.7261   1,920
+nurse vs CAUTI      +0.031      0.1463   +0.020       0.3488   2,197
+doctor vs CAUTI     +0.080      0.0002   +0.069       0.0012   2,197
+nurse vs PSI-90     −0.070      0.0002   −0.049       0.0085   2,886
+doctor vs PSI-90    −0.039      0.0362   −0.024       0.1974   2,886
+
+p-values (two-tailed) calculated in Excel from r (or ρ) and n; alpha = 0.05.
 */
